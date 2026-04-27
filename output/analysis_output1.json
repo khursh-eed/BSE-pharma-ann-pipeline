@@ -1,0 +1,39 @@
+What a fascinating dataset! Let's dive in and extract some insights from this pharma announcement data.
+
+**Volume Comparison**
+
+The volume of announcements across the three periods (During-COVID, Post-COVID, Pre-COVID) shows:
+
+* Alkem had a significant increase in announcements post-COVID (90) compared to during COVID (64).
+* Aurobindo Pharma saw a substantial rise in announcements post-COVID (253) and pre-COVID (351), indicating a possible increase in business activity.
+* Cipla's announcement volume remained relatively consistent across the three periods, with a slight dip during COVID.
+
+**Regulatory Comparison**
+
+Analyzing the regulatory category, we see:
+
+* Alkem had more AGM/EGM announcements (22) than other categories, suggesting a focus on shareholder communications.
+* Aurobindo Pharma's "Company Update" category saw an overwhelming majority of announcements (684), indicating frequent updates about their business operations.
+
+**Board Meeting Comparison**
+
+Comparing board meeting announcements, we notice:
+
+* Cipla had more board meetings during the COVID period (26) compared to post-COVID (13).
+* Dr Reddy had fewer board meetings pre-COVID (15) compared to during and post-COVID periods.
+
+**COVID Disruption Signal**
+
+The volume of announcements during the COVID period suggests a potential disruption in business operations. Companies like Alkem, Aurobindo Pharma, and Cipla saw significant decreases in announcement volume during this time.
+
+**Key Findings**
+
+Based on these insights, some key findings are:
+
+1. **Aurobindo Pharma**: Experienced significant growth in announcements post-COVID, indicating a possible increase in business activity.
+2. **Cipla**: Maintained relatively consistent announcement volumes across the three periods, with a slight dip during COVID.
+3. **Alkem**: Showed increased announcement volume post-COVID, possibly indicating a return to normalcy after the pandemic.
+
+These findings provide valuable insights into the pharma industry's response to the COVID-19 pandemic and potential changes in business operations.
+
+Would you like me to help with any specific questions or further analysis?

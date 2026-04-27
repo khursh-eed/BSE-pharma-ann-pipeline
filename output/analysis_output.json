@@ -1,0 +1,22 @@
+{
+  "volume_comparison": {
+    "most_active_company": "Aurobindo Pharma",
+    "least_active_company": "Ipca",
+    "covid_impact": "Total count increased during COVID period for most companies"
+  },
+  "regulatory_comparison": {
+    "summary": "Company updates dominate regulatory activity, with Cipla and Dr Reddy having the highest counts"
+  },
+  "board_meeting_comparison": {
+    "summary": "Most companies had fewer board meetings during COVID, except for Alkem which had more"
+  },
+  "covid_disruption_signal": {
+    "strongest_signal_company": "Aurobindo Pharma",
+    "key_observation": "Companies with the highest volume counts during COVID also show stronger disruption signals"
+  },
+  "key_findings": [
+    "Total count increased during COVID period for most companies",
+    "Company updates dominate regulatory activity",
+    "Most companies had fewer board meetings during COVID, except for Alkem which had more"
+  ]
+}
