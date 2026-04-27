@@ -19,7 +19,7 @@ The pipeline consists of:
 * Requests (API calls)
 * SQLite
 * Pandas
-* Ollama (LLM - llama3/mistral)
+* Ollama (LLM - llama3)
 
 ---
 
@@ -28,6 +28,7 @@ The pipeline consists of:
 ### 1. Install dependencies
 
 pip install -r requirements.txt
+and install Ollama separately from https://ollama.com
 
 ---
 
@@ -154,10 +155,15 @@ This ensured meaningful and efficient analysis.
 ## Project Structure
 
 scraper/
+    scarper.py
 pipeline/
+    cleaner.py
+    validate.py
 analysis/
-data/
+    analyzer.py
 outputs/
+    analysis_output.json - (final one)
+    analysis_output.json - (before prompt engineering)
 
 ---
 
